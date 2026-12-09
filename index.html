@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Crown Cuts Abuja | Book your cut</title>
+<meta name="claude:search" content="Demo booking website for a barbershop called Crown Cuts Abuja. Customers pick a service, barber, date and time and book; an owner view lists and manages the bookings. Dark and gold look, built for phones. Also known as a barber appointment page or salon booking app.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#f6f1e6;--card:#fffdf8;--ink:#1b1810;--mut:#6a624f;--gold:#9a6f12;--on:#fffaf0;--line:#e3d8bf;--ok:#2d7a4b;--bad:#b3261e;--dis:#ece4d0;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0f0e0b;--card:#1a1813;--ink:#f4ecd8;--mut:#a79d86;--gold:#d8ab4c;--on:#15110a;--line:#2f2a1f;--ok:#58c183;--bad:#ff8a80;--dis:#24211a}}
+:root[data-theme="dark"]{--bg:#0f0e0b;--card:#1a1813;--ink:#f4ecd8;--mut:#a79d86;--gold:#d8ab4c;--on:#15110a;--line:#2f2a1f;--ok:#58c183;--bad:#ff8a80;--dis:#24211a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*:before,*:after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Instrument Sans",system-ui,sans-serif}
+.pole{height:10px;background:repeating-linear-gradient(135deg,var(--gold) 0 10px,var(--bg) 10px 20px)}
+.wrap{max-width:560px;margin:0 auto;padding:20px 16px 48px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:18px}
+.tabs{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.tabs button{border:0;background:none;color:var(--mut);padding:8px 14px;font:inherit;font-size:14px;cursor:pointer}
+.tabs button.on{background:var(--gold);color:var(--on);font-weight:600}
+h1{font:800 40px/1.05 Fraunces,Georgia,serif;margin:0 0 6px;letter-spacing:-.5px}
+h2{font:600 19px/1.2 Fraunces,Georgia,serif;margin:26px 0 10px}
+.sub{color:var(--mut);margin:0 0 14px}
+.wa{display:inline-block;background:#1f9d55;color:#fff;text-decoration:none;padding:10px 16px;border-radius:10px;font-weight:600;font-size:15px}
+.grid{display:grid;gap:8px}
+.opt{display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;width:100%;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:13px 14px;font:inherit;cursor:pointer}
+.opt small{color:var(--mut)}
+.opt.on{border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold)}
+.row{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+.chip{flex:0 0 auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:9px 13px;font:inherit;font-size:15px;cursor:pointer;text-align:center}
+.chip.on{background:var(--gold);color:var(--on);border-color:var(--gold);font-weight:600}
+.times{grid-template-columns:repeat(3,1fr)}
+.times .chip{padding:12px 4px}
+.chip:disabled{background:var(--dis);color:var(--mut);text-decoration:line-through;cursor:not-allowed;opacity:.7}
+input{width:100%;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:13px;font:inherit;margin-bottom:8px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.go{width:100%;margin-top:14px;background:var(--gold);color:var(--on);border:0;border-radius:12px;padding:15px;font:600 17px "Instrument Sans",sans-serif;cursor:pointer}
+.err{color:var(--bad);margin:10px 0 0;font-size:15px}
+.note{color:var(--mut);font-size:13px;margin-top:22px}
+.ticket{background:var(--card);border:1px dashed var(--gold);border-radius:14px;padding:20px;margin-top:8px}
+.ticket dl{margin:12px 0 0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px}
+.ticket dt{color:var(--mut)}.ticket dd{margin:0;font-weight:600}
+.bk{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 14px;margin-bottom:8px}
+.bk b{display:block}.bk span{color:var(--mut);font-size:14px}
+.bk .st{font-size:13px;font-weight:600;margin-top:6px;display:block}
+.acts{display:flex;gap:8px;margin-top:10px}
+.acts button{flex:1;padding:9px;border-radius:9px;border:1px solid var(--line);background:none;color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+.stats{display:flex;gap:8px;margin-bottom:12px}
+.stats div{flex:1;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.stats b{font:800 26px Fraunces,Georgia,serif;display:block}
+@media (prefers-reduced-motion:no-preference){.ticket{animation:pop .25s ease-out}@keyframes pop{from{transform:scale(.97);opacity:0}}}
+</style>
+</head>
+<body>
+<div class="pole"></div>
+<div class="wrap">
+  <div class="top">
+    <div class="tabs"><button data-a="view" data-v="cust" id="t1">Book a cut</button><button data-a="view" data-v="own" id="t2">Owner view</button></div>
+  </div>
+  <div id="app"></div>
+  <p class="note">Demo page: bookings are kept only while this page is open and are not sent to a real shop.</p>
+</div>
+<script>
+var SV=[["Haircut",3000,"30 min"],["Haircut + beard trim",4500,"45 min"],["Beard trim",2000,"20 min"],["Kids’ cut",2000,"25 min"],["Braids",6000,"2 hrs"],["Wash and style",2500,"30 min"]];
+var BA=["Emeka","Tunde","Ibrahim"],TM=[9,10,11,12,13,14,15,16,17,18,19];
+var s={view:"cust",svc:null,barber:"any",date:null,time:null,name:"",phone:"",err:"",done:null};
+var DAYS=[],d=new Date();
+while(DAYS.length<7){if(d.getDay()!==0)DAYS.push(new Date(d));d=new Date(d.getTime()+864e5)}
+function key(x){return x.getFullYear()+"-"+(x.getMonth()+1)+"-"+x.getDate()}
+function lab(x){return x.toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"})}
+function tl(h){return (h>12?h-12:h)+":00 "+(h>=12?"PM":"AM")}
+function naira(n){return "₦"+n.toLocaleString("en-NG")}
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+var id=0,BK=[];
+function add(date,time,barber,svc,name,phone){BK.push({id:++id,date:date,time:time,barber:barber,svc:svc,name:name,phone:phone,st:"upcoming"})}
+var k0=key(DAYS[0]);
+add(k0,11,"Emeka",0,"Chidi O.","0803 000 0001");add(k0,11,"Tunde",1,"Sani A.","0803 000 0002");add(k0,11,"Ibrahim",2,"Bola K.","0803 000 0003");add(k0,13,"Tunde",0,"Femi D.","0803 000 0004");
+function free(dk,h,b){return !BK.some(function(x){return x.date===dk&&x.time===h&&x.barber===b&&x.st!=="cancelled"})}
+function ok(dk,h){return s.barber==="any"?BA.some(function(b){return free(dk,h,b)}):free(dk,h,s.barber)}
+function cust(){
+  if(s.done){var b=s.done;return '<h1>You’re booked.</h1><p class="sub">Show this at the shop.</p><div class="ticket"><dl><dt>Service</dt><dd>'+SV[b.svc][0]+'</dd><dt>Barber</dt><dd>'+b.barber+'</dd><dt>When</dt><dd>'+lab(DAYS.filter(function(x){return key(x)===b.date})[0])+', '+tl(b.time)+'</dd><dt>Name</dt><dd>'+esc(b.name)+'</dd><dt>Price</dt><dd>'+naira(SV[b.svc][1])+' (pay at the shop)</dd></dl></div><button class="go" data-a="again">Book another cut</button>'}
+  var h='<h1>Crown Cuts Abuja</h1><p class="sub">Fresh cuts. Zero waiting.<br>Wuse 2, Abuja. Mon to Sat, 9 AM to 8 PM.</p><a class="wa" href="https://wa.me/2348000000000">Chat on WhatsApp</a>';
+  h+='<h2>Pick a service</h2><div class="grid">'+SV.map(function(v,i){return '<button class="opt'+(s.svc===i?' on':'')+'" data-a="svc" data-v="'+i+'"><span>'+v[0]+'<br><small>'+v[2]+'</small></span><b>'+naira(v[1])+'</b></button>'}).join("")+'</div>';
+  h+='<h2>Choose a barber</h2><div class="row">'+["any"].concat(BA).map(function(b){return '<button class="chip'+(s.barber===b?' on':'')+'" data-a="barber" data-v="'+b+'">'+(b==="any"?"Any barber":b)+'</button>'}).join("")+'</div>';
+  h+='<h2>Pick a day</h2><div class="row">'+DAYS.map(function(x){var k=key(x);return '<button class="chip'+(s.date===k?' on':'')+'" data-a="date" data-v="'+k+'">'+lab(x)+'</button>'}).join("")+'</div>';
+  if(s.date){h+='<h2>Pick a time</h2><div class="grid times">'+TM.map(function(t){var o=ok(s.date,t);return '<button class="chip'+(s.time===t?' on':'')+'" data-a="time" data-v="'+t+'"'+(o?'':' disabled')+'>'+tl(t)+'</button>'}).join("")+'</div>'}
+  h+='<h2>Your details</h2><input id="nm" placeholder="Your name" autocomplete="name" value="'+esc(s.name)+'"><input id="ph" placeholder="Phone number" inputmode="tel" autocomplete="tel" value="'+esc(s.phone)+'">';
+  if(s.err)h+='<p class="err">'+s.err+'</p>';
+  h+='<button class="go" data-a="book">Book appointment'+(s.svc!==null?' · '+naira(SV[s.svc][1]):'')+'</button>';
+  return h}
+function own(){
+  var up=BK.filter(function(x){return x.st==="upcoming"}).length,dn=BK.filter(function(x){return x.st==="completed"}).length;
+  var L=BK.slice().sort(function(a,b){return a.date===b.date?a.time-b.time:DAYS.findIndex(function(x){return key(x)===a.date})-DAYS.findIndex(function(x){return key(x)===b.date})});
+  var h='<h1>Today at the shop</h1><p class="sub">Every booking appears here the moment a customer books.</p><div class="stats"><div><b>'+up+'</b>Upcoming</div><div><b>'+dn+'</b>Completed</div></div>';
+  if(!L.length)return h+'<p class="sub">No bookings yet. Share your booking link to get the first one.</p>';
+  return h+L.map(function(x){var c=x.st==="cancelled",col=x.st==="completed"?"var(--ok)":c?"var(--bad)":"var(--gold)";
+    return '<div class="bk"><b>'+esc(x.name)+' · '+SV[x.svc][0]+'</b><span>'+lab(DAYS.filter(function(y){return key(y)===x.date})[0])+', '+tl(x.time)+' with '+x.barber+'<br>'+esc(x.phone)+'</span><span class="st" style="color:'+col+'">'+x.st.charAt(0).toUpperCase()+x.st.slice(1)+'</span>'+(x.st==="upcoming"?'<div class="acts"><button data-a="done" data-v="'+x.id+'">Mark completed</button><button data-a="cancel" data-v="'+x.id+'">Cancel booking</button></div>':'')+'</div>'}).join("")}
+function render(){
+  document.getElementById("app").innerHTML=s.view==="cust"?cust():own();
+  document.getElementById("t1").className=s.view==="cust"?"on":"";document.getElementById("t2").className=s.view==="own"?"on":"";
+  var n=document.getElementById("nm"),p=document.getElementById("ph");
+  if(n)n.oninput=function(){s.name=n.value};if(p)p.oninput=function(){s.phone=p.value}}
+document.addEventListener("click",function(e){
+  var t=e.target.closest("[data-a]");if(!t||t.disabled)return;var a=t.dataset.a,v=t.dataset.v;
+  if(a==="view"){s.view=v}
+  else if(a==="svc"){s.svc=+v;s.err=""}
+  else if(a==="barber"){s.barber=v;s.time=null}
+  else if(a==="date"){s.date=v;s.time=null}
+  else if(a==="time"){s.time=+v;s.err=""}
+  else if(a==="again"){s.done=null;s.svc=null;s.time=null;s.name="";s.phone=""}
+  else if(a==="done"||a==="cancel"){BK.forEach(function(x){if(x.id===+v)x.st=a==="done"?"completed":"cancelled"})}
+  else if(a==="book"){
+    var m=s.svc===null?"Choose a service.":!s.date?"Choose a day.":s.time===null?"Choose a time.":!s.name.trim()?"Enter your name.":s.phone.replace(/\D/g,"").length<10?"Enter a valid phone number.":"";
+    if(m){s.err=m}else{var b=s.barber==="any"?BA.filter(function(x){return free(s.date,s.time,x)})[0]:s.barber;
+      add(s.date,s.time,b,s.svc,s.name.trim(),s.phone.trim());s.done=BK[BK.length-1];s.err=""}}
+  render();window.scrollTo(0,0)});
+render();
+</script>
+</body>
+</html>
